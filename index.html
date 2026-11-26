@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Little Flower English Medium School, Panchali</title>
+<link rel="icon" href="images/logo.webp" type="image/webp">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fffaf3;--surface:#ffffff;--text:#2a2320;--muted:#6b5f58;--brand:#b3345a;--brand-ink:#ffffff;--accent:#2f7d5b;--line:#eadfd3;--soft:#fbe9ee;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1614;--surface:#251e1b;--text:#f4ece6;--muted:#b9aca3;--brand:#ee7a9c;--brand-ink:#2a1119;--accent:#6fc79f;--line:#3a2f2a;--soft:#33232a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b1614;--surface:#251e1b;--text:#f4ece6;--muted:#b9aca3;--brand:#ee7a9c;--brand-ink:#2a1119;--accent:#6fc79f;--line:#3a2f2a;--soft:#33232a;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 52px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{position:relative;margin:0;background:var(--bg);color:var(--text);font-family:Nunito,system-ui,sans-serif;line-height:1.6}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2;margin:0 0 .5em}
+a{color:var(--brand)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+header .wrap{position:relative;z-index:1}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;flex-wrap:wrap}
+.logo{font-family:Fraunces,serif;font-weight:700;font-size:1.1rem;text-decoration:none;color:var(--text)}
+.logo{display:inline-flex;align-items:center;gap:10px}
+.mark{width:40px;height:40px;border-radius:50%;display:block;flex:none}
+.logo span{color:var(--brand)}
+nav ul{list-style:none;display:flex;gap:16px;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem}
+nav ul a:hover{color:var(--brand)}
+.hero{padding:64px 0 56px;background:linear-gradient(180deg,var(--soft),var(--bg))}
+.hero p.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;margin:0 0 10px}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);max-width:15ch}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:56ch}
+.btn{display:inline-block;background:var(--brand);color:var(--brand-ink);padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;margin:8px 10px 0 0}
+.btn.alt{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+section{padding:56px 0}
+section h2{font-size:clamp(1.5rem,4vw,2.1rem)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{font-size:1.1rem;margin-bottom:.3em}
+.card p{margin:0;color:var(--muted)}
+.icon{font-size:1.6rem;display:block;margin-bottom:6px}
+.alt-bg{background:var(--surface);border-block:1px solid var(--line)}
+.stats{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));text-align:center}
+.stats b{display:block;font-family:Fraunces,serif;font-size:1.8rem;color:var(--brand)}
+.stats span{color:var(--muted);font-size:.9rem}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps>li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 56px;position:relative}
+.steps>li::before{content:counter(s);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--brand);color:var(--brand-ink);display:grid;place-items:center;font-weight:700}
+.contact{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.note{font-size:.85rem;color:var(--muted);margin-top:10px}
+.avatar{width:88px;height:88px;border-radius:50%;background:var(--soft);color:var(--brand);display:grid;place-items:center;font-family:Fraunces,Georgia,serif;font-weight:700;font-size:1.8rem;margin-bottom:12px;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.role{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;margin:0 0 8px!important}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 6px}
+.chips span{background:var(--soft);color:var(--brand);border:1px solid var(--line);padding:8px 16px;border-radius:999px;font-weight:600;font-size:.95rem}
+.status{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:.95rem;margin:0 0 14px}
+.status .dot{width:10px;height:10px;border-radius:50%;background:#d93a3a;display:inline-block}
+.status b{color:#d93a3a}
+.status.open .dot{background:var(--accent)}
+.status.open b{color:var(--accent)}
+.sin{font-weight:700;color:#d93a3a}
+.sin.open{color:var(--accent)}
+.gallery{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),320px));justify-content:start;align-items:start;margin-top:12px}
+.ph{aspect-ratio:4/3;border:2px dashed var(--line);border-radius:12px;display:grid;place-items:center;color:var(--muted);font-size:1.6rem;background:var(--bg)}
+.gallery img{width:100%;height:auto;border-radius:12px;display:block}
+.act-list{display:grid;gap:16px;margin-top:20px}
+button.btn{cursor:pointer;font:inherit;font-weight:700;background:transparent;margin-top:14px}
+button.btn.alt{border:2px solid var(--brand);color:var(--brand)}
+[hidden]{display:none!important}
+:root{--navbg:#5b1a30;--navfg:#ffffff;--nameG:#17613e}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--navbg:#2a1d22;--navfg:#f4ece6;--nameG:#7fd6a9}}
+:root[data-theme="dark"]{--navbg:#2a1d22;--navfg:#f4ece6;--nameG:#7fd6a9}
+header.site{position:relative;background:none;border:0;z-index:auto}
+.topstrip{background:var(--brand);color:var(--brand-ink);font-size:.8rem}
+.topstrip .wrap{display:flex;flex-wrap:wrap;gap:4px 22px;justify-content:space-between;padding-top:6px;padding-bottom:6px}
+.topstrip a{color:inherit}
+.brand{background:var(--soft);border-bottom:1px solid var(--line);padding:14px 0}
+.brandrow{display:flex;align-items:center;justify-content:center;gap:18px}
+.brandrow .mark{width:104px;height:104px}
+.brandtext{text-align:center}
+.org{margin:0;font-size:.85rem;color:var(--muted);font-weight:700}
+.schoolname{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(2rem,6vw,3.4rem);line-height:1.1;letter-spacing:.01em;color:var(--text)}
+.addr{margin:4px 0 0;font-size:.82rem;color:var(--brand);font-weight:700}
+nav.mainnav{display:block;padding:0;position:sticky;top:env(safe-area-inset-top,0px);background:var(--navbg);z-index:5}
+nav.mainnav ul{list-style:none;margin:0;padding:0;display:flex;justify-content:center;flex-wrap:wrap;gap:0 4px}
+nav.mainnav a{display:block;padding:12px 14px;color:var(--navfg);text-decoration:none;font-weight:700;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
+nav.mainnav a:hover{background:rgba(255,255,255,.14)}
+@media (max-width:600px){.brandrow{flex-direction:column;gap:8px}.topstrip .wrap{justify-content:center;text-align:center}}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.9rem;text-align:center}
+</style>
+</head>
+<body>
+<header class="site">
+<div class="topstrip"><div class="wrap"><span>📍 Panchali, Palghar – 401404</span><span>✉️ <a href="mailto:vidyanand.littleflower@gmail.com">vidyanand.littleflower@gmail.com</a></span><span>🕒 Mon–Sat: 7:00 AM – 1:15 PM</span></div></div>
+<div class="brand"><div class="wrap brandrow"><a href="#top" aria-label="Home"><img class="mark" src="images/logo.webp" alt="Little Flower English Medium School logo" width="104" height="104"></a><div class="brandtext"><p class="org">Vidyanand Shikshan Sanstha’s</p><div class="schoolname">LITTLE FLOWER ENGLISH MEDIUM SCHOOL</div><p class="addr">Panchali, Palghar – 401404 · Self-Finance Govt. Recognised School</p></div></div></div>
+</header>
+<nav class="mainnav" aria-label="Main"><div class="wrap"><ul><li><a href="#about">About</a></li><li><a href="#leadership">Leadership</a></li><li><a href="#learn">Learning</a></li><li><a href="#life">Campus Life</a></li><li><a href="#activities">Activities</a></li><li><a href="#facilities">Facilities</a></li><li><a href="#admissions">Admissions</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<p class="eyebrow">Est. 2009 · Nursery to Std 10 · Panchali, Palghar</p>
+<h1>Where little ones bloom into bright minds.</h1>
+<p class="lead">Little Flower English Medium School offers a caring, disciplined and joyful English-medium education that helps every child grow in knowledge, character and confidence.</p>
+<p class="status" data-status><i class="dot"></i><b data-s-label>Checking…</b><span data-s-detail></span><span> · <a href="tel:+919270320984">+91 92703 20984</a></span></p><br>
+<a class="btn" href="#admissions">Apply for Admission</a><a class="btn alt" href="#contact">Visit Us</a><a class="btn alt" href="https://www.instagram.com/littleflower.panchali/" target="_blank" rel="noopener">📸 Instagram</a>
+</div></div>
+
+<section id="about"><div class="wrap">
+<h2>About our school</h2>
+<p style="max-width:68ch;color:var(--muted)">Run by Vidyanand Shikshan Sanstha, Little Flower English Medium School was established in 2009 and recognised by the State Government in 2016. We are a co-educational SSC board school offering affordable, quality education from Pre-Primary to Grade 10 in the Palghar region, with more than 10 years of experience. Our teachers treat every child as an individual, building strong foundations in language, mathematics and science alongside values, discipline and care for others.</p>
+<div class="grid" style="margin-top:20px">
+<div class="card"><span class="icon">🎯</span><h3>Our mission</h3><p>To nurture curious, confident and compassionate learners ready for the world.</p></div>
+<div class="card"><span class="icon">🤝</span><h3>Our values</h3><p>Respect, honesty, kindness and hard work guide everything we do.</p></div>
+<div class="card"><span class="icon">🗣️</span><h3>English medium</h3><p>Strong spoken and written English from the early years onwards.</p></div>
+</div></div></section>
+
+<section id="leadership"><div class="wrap">
+<h2>Our leadership</h2>
+<div class="grid">
+<div class="card"><div class="avatar"><img src="images/01-mr-prakash-vishnu-chaudhari.jpg" alt="Mr. Prakash Vishnu Chaudhari" width="88" height="88"></div><h3>Mr. Prakash Vishnu Chaudhari</h3><p class="role">Chairman</p><p>Mr. Prakash Vishnu Chaudhari brings nearly 50 years of rich experience in community service and social welfare. His lifelong dedication to social development and community upliftment continues to guide the institution’s vision, growth, and commitment to society.</p></div>
+<div class="card"><div class="avatar"><img src="images/02-mrs-mohini-prakash-chaudhari.jpg" alt="Mrs. Mohini Prakash Chaudhari" width="88" height="88"></div><h3>Mrs. Mohini Prakash Chaudhari</h3><p class="role">Secretary</p><p>Mrs. Mohini Prakash Chaudhari is a dedicated educationist with 36 years of rich experience in the field of education. She has served as a Senior Teacher bringing her vast knowledge and experience to guide the school’s growth and development.</p></div>
+<div class="card"><div class="avatar"><img src="images/03-mr-pratik-prakash-chaudhari.jpg" alt="Mr. Pratik Prakash Chaudhari" width="88" height="88"></div><h3>Mr. Pratik Prakash Chaudhari</h3><p class="role">Treasurer</p><p>Mr. Pratik Chaudhari holds a Master’s degree in Information Technology and brings a strong technical and analytical perspective to the institution’s administration and financial management.</p></div>
+<div class="card"><div class="avatar"><img src="images/04-mr-sushilkumar-prajapati.jpg" alt="Mr. Sushilkumar Prajapati" width="88" height="88"></div><h3>Mr. Sushilkumar Prajapati</h3><p class="role">Principal · M.Com, B.Ed</p><p>Mr. Sushilkumar Prajapati has around 15 years of experience in the field of education and school administration. His dedication, leadership, and administrative expertise contribute to the academic excellence and overall development of the institution.</p></div>
+</div></div></section>
+
+<section id="learn" class="alt-bg"><div class="wrap">
+<h2>Learning at Little Flower</h2>
+<div class="grid">
+<div class="card"><span class="icon">🧸</span><h3>Pre-school</h3><p>Nursery: 3 years completed<br>Jr. KG: 4 years completed<br>Sr. KG: 5 years completed</p></div>
+<div class="card"><span class="icon">📚</span><h3>Primary</h3><p>Grades 1 to 5 build firm foundations in reading and writing. In line with NEP 2020 the minimum age for Class 1 is six years.</p></div>
+<div class="card"><span class="icon">🔬</span><h3>Secondary</h3><p>Grades 6 to 10 give students the knowledge, skills and attitudes needed for personal and national development.</p></div>
+<div class="card"><span class="icon">💻</span><h3>Skills for tomorrow</h3><p>Computer awareness, reading habits and communication skills.</p></div>
+</div></div></section>
+
+<section id="life"><div class="wrap">
+<h2>Life on campus</h2>
+<p><a class="btn" href="#activities">See activities &amp; competitions →</a></p>
+<div class="grid">
+<div class="card"><span class="icon">⚽</span><h3>Sports &amp; games</h3><p>Daily play, drill and inter-house competitions.</p></div>
+<div class="card"><span class="icon">🎨</span><h3>Arts &amp; culture</h3><p>Drawing, singing, dance and annual day performances.</p></div>
+<div class="card"><span class="icon">🎉</span><h3>Celebrations</h3><p>Independence Day, Republic Day, Children's Day and festivals.</p></div>
+<div class="card"><span class="icon">🛡️</span><h3>Safe &amp; caring</h3><p>A supervised, child-friendly environment with attentive staff.</p></div>
+</div></div></section>
+
+<section class="alt-bg"><div class="wrap">
+<div class="stats">
+<div><b>280</b><span>Students</span></div>
+<div><b>15</b><span>Qualified teachers</span></div>
+<div><b>19 : 1</b><span>Student–teacher ratio</span></div>
+<div><b>13</b><span>Classrooms</span></div>
+</div>
+
+</div></section>
+
+<section id="facilities"><div class="wrap">
+<h2>Facilities &amp; teachers</h2>
+<div class="grid">
+<div class="card"><span class="icon">👩‍🏫</span><h3>Dedicated teachers</h3><p>15 qualified teachers guiding every class.</p></div>
+<div class="card"><span class="icon">🧑‍💼</span><h3>Admin and support staff</h3><p>5 administrative staff and 4 non-teaching staff.</p></div>
+<div class="card"><span class="icon">👧🧒</span><h3>Our students</h3><p>280 children, 166 boys and 114 girls, learning together.</p></div>
+<div class="card"><span class="icon">🏫</span><h3>Classrooms</h3><p>13 classrooms spread over 3 floors.</p></div>
+<div class="card"><span class="icon">📖</span><h3>Library</h3><p>A school library with 175+ books for young readers.</p></div>
+<div class="card"><span class="icon">🏃</span><h3>Ground</h3><p>Open ground for games, drills and sports.</p></div>
+<div class="card"><span class="icon">🔬</span><h3>Science laboratory</h3><p>Hands-on learning for curious young scientists.</p></div>
+<div class="card"><span class="icon">💻</span><h3>Computer room</h3><p>A dedicated room to build computer skills.</p></div>
+<div class="card"><span class="icon">🎤</span><h3>Assembly hall</h3><p>A hall for assemblies, programmes and events.</p></div>
+<div class="card"><span class="icon">🧑‍🏫</span><h3>Staff room</h3><p>A common room for our teaching and administrative staff.</p></div>
+<div class="card"><span class="icon">🚻</span><h3>Separate toilets</h3><p>8 separate toilets for boys and girls.</p></div>
+
+<div class="card"><span class="icon">👪</span><h3>Parent involvement</h3><p>An active School Management Committee that met 3 times last year.</p></div>
+</div></div></section>
+
+<section id="admissions" class="alt-bg"><div class="wrap">
+<h2>Admissions</h2>
+<p style="color:var(--muted);max-width:60ch">Admissions are handled in person at the school office; <span style="background:var(--soft);color:var(--brand);font-weight:700;padding:2px 8px;border-radius:6px">there is no online application portal</span>. Enquiries for the coming academic session usually begin between November and February, with the new session starting in April or June. Please confirm the exact cut-off date with the school.</p>
+<ol class="steps">
+<li><b>Enquire</b> – call +91 92703 20984 or visit the school office to ask when admission forms are being given out.</li>
+<li><b>Submit documents</b>
+<ul style="list-style:disc;margin:6px 0 0;padding-left:20px"><li style="all:revert;list-style:disc;padding:0;margin:0;border:0;background:none">Birth certificate</li><li style="all:revert;list-style:disc;padding:0;margin:0;border:0;background:none">Previous school record (if any)</li><li style="all:revert;list-style:disc;padding:0;margin:0;border:0;background:none">Aadhaar card</li><li style="all:revert;list-style:disc;padding:0;margin:0;border:0;background:none">Passport-size photographs</li></ul></li>
+<li><b>Check age criteria</b> – for pre-school admission:
+<ul style="list-style:disc;margin:6px 0 0;padding-left:20px"><li style="all:revert;list-style:disc;padding:0;margin:0;border:0;background:none">Nursery: 3 years completed</li><li style="all:revert;list-style:disc;padding:0;margin:0;border:0;background:none">Jr. KG: 4 years completed</li><li style="all:revert;list-style:disc;padding:0;margin:0;border:0;background:none">Sr. KG: 5 years completed</li></ul></li>
+<li><b>Meet the Principal</b> – a short and friendly interaction with the child and parents.</li>
+<li><b>Confirm</b> – complete fee formalities to secure the seat.</li>
+</ol>
+<p class="note"><b>Fees:</b> the fee structure varies by class and is not published online. Please call the school office or email <a href="mailto:vidyanand.littleflower@gmail.com">vidyanand.littleflower@gmail.com</a> for the current fee details. Please also confirm the document list and dates with the office.</p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Contact us</h2>
+<div class="contact">
+<div class="card"><h3>📍 Address</h3><p>Little Flower English Medium School<br>Panchali, Palghar – 401404<br>Maharashtra</p></div>
+<div class="card"><h3>📞 Phone &amp; email</h3><p>Phone: <a href="tel:+919270320984">+91 92703 20984</a><br>Email: <a href="mailto:vidyanand.littleflower@gmail.com">vidyanand.littleflower@gmail.com</a><br>Office hours: 7:00 AM – 1:15 PM, Mon–Sat<br><span class="sin" data-s-inline></span></p></div>
+<div class="card"><h3>🗺️ Find us</h3><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Little+Flower+English+Medium+School+Panchali+Palghar" target="_blank" rel="noopener">Open in Google Maps →</a></p></div>
+<div class="card"><h3>🚆 How to reach</h3><p><b>By train:</b> Western Railway to Palghar station, then an auto north along Boisar–Palghar Road (about 8.7 km, 20 min).<br><b>By road from Vasai-Virar:</b> NH 48 north, exit at Chilhar onto Boisar Road, then Boisar–Palghar Road (about 72 km, tolls apply).</p></div>
+<div class="card"><h3>📸 Follow us</h3><p><a href="https://www.instagram.com/littleflower.panchali/" target="_blank" rel="noopener">@littleflower.panchali on Instagram →</a></p></div>
+</div></div></section>
+</main>
+<main id="activities-page" hidden>
+<section><div class="wrap">
+<p><a href="#top">← Back to home</a></p>
+<h2>Activities &amp; competitions</h2>
+<p style="color:var(--muted);max-width:60ch">Life at Little Flower goes beyond the classroom. Photos from our activities and competitions will be shared here.</p>
+<div class="act-list">
+<div class="card"><h3>Our School</h3><div class="gallery"><img src="images/05-school-poster-showing-the-school-building.jpg" alt="School poster showing the school building and children reading books, with the message Books Build Better Futures" width="711" height="900" loading="lazy" decoding="async"><img src="images/06-students-reading-books-together-at-a.jpg" alt="Students reading books together at a long table in the school library" width="900" height="546" loading="lazy" decoding="async"><img src="images/07-students-reading-in-a-classroom-with.jpg" alt="Students reading in a classroom with a teacher standing behind them" width="900" height="450" loading="lazy" decoding="async"><img src="images/08-students-carrying-the-school-banner-while.jpg" alt="Students carrying the school banner while walking along a path" width="900" height="882" loading="lazy" decoding="async"></div></div>
+<div class="card"><h3>Cultural Activities</h3><div class="gallery"><img src="images/09-children-and-teachers-dressed-in-traditional.jpg" alt="Children and teachers dressed in traditional costumes and orange turbans at a cultural procession" width="900" height="675"><img src="images/10-students-and-teachers-in-traditional-dress.jpg" alt="Students and teachers in traditional dress carrying saffron flags in a cultural procession through the village" width="900" height="675" loading="lazy" decoding="async"><img src="images/11-children-in-traditional-costumes-walking-in.jpg" alt="Children in traditional costumes walking in a cultural procession along the road" width="675" height="900" loading="lazy" decoding="async"></div><div class="gallery" id="more-cultural" hidden><img src="images/12-a-young-child-in-a-white.jpg" alt="A young child in a white costume standing in front of a Children’s Day chalkboard" width="675" height="900" loading="lazy" decoding="async"><img src="images/13-a-young-boy-in-a-vest.jpg" alt="A young boy in a vest and cap standing in front of a Children’s Day chalkboard" width="675" height="900" loading="lazy" decoding="async"><img src="images/14-children-in-fancy-dress-costumes-with.jpg" alt="Children in fancy dress costumes with teachers on Children’s Day" width="900" height="675" loading="lazy" decoding="async"><img src="images/15-young-children-dressed-in-yellow-costumes.jpg" alt="Young children dressed in yellow costumes with two teachers at the Dahi Handi celebration" width="675" height="900" loading="lazy" decoding="async"><img src="images/16-toddlers-dressed-in-yellow-and-white.jpg" alt="Toddlers dressed in yellow and white Krishna costumes with flutes" width="900" height="675" loading="lazy" decoding="async"><img src="images/17-little-girls-in-colourful-traditional-dresses.jpg" alt="Little girls in colourful traditional dresses holding decorated pots on Janmashtami" width="900" height="675" loading="lazy" decoding="async"></div><button class="btn alt" type="button" data-more="more-cultural">See more photos (6)</button></div>
+<div class="card"><h3>Academic Activities</h3><div class="gallery"><img src="images/18-group-photo-of-students-and-teachers.jpg" alt="Group photo of students and teachers in school uniform" width="900" height="675" loading="lazy" decoding="async"><img src="images/19-judges-tasting-dishes-at-a-school.jpg" alt="Judges tasting dishes at a school cooking competition" width="900" height="675" loading="lazy" decoding="async"><img src="images/20-students-holding-saplings-at-a-tree.jpg" alt="Students holding saplings at a tree plantation event" width="900" height="405" loading="lazy" decoding="async"></div><div class="gallery" id="more-academic" hidden><img src="images/21-a-police-officer-presenting-a-rose.jpg" alt="A police officer presenting a rose to a guest during a school programme" width="675" height="900" loading="lazy" decoding="async"><img src="images/22-guests-handing-a-booklet-to-a.jpg" alt="Guests handing a booklet to a student during a school programme" width="675" height="900" loading="lazy" decoding="async"><img src="images/23-group-photo-of-teachers-and-students.jpg" alt="Group photo of teachers and students on the school grounds" width="900" height="675" loading="lazy" decoding="async"><img src="images/24-young-children-and-teachers-visiting-a.jpg" alt="Young children and teachers visiting a historic fort" width="675" height="900" loading="lazy" decoding="async"><img src="images/25-students-sitting-on-steps-beside-a.jpg" alt="Students sitting on steps beside a water tank during an educational outing" width="900" height="506" loading="lazy" decoding="async"><img src="images/26-young-children-holding-up-their-kite.jpg" alt="Young children holding up their kite drawings in class" width="900" height="505" loading="lazy" decoding="async"><img src="images/27-students-listening-to-a-talk-by.jpg" alt="Students listening to a talk by the police in school" width="900" height="533" loading="lazy" decoding="async"></div><button class="btn alt" type="button" data-more="more-academic">See more photos (7)</button></div>
+<div class="card"><h3>Fancy Dress</h3><div class="gallery"><img src="images/28-a-little-girl-in-an-apple.jpg" alt="A little girl in an apple costume speaking into a microphone at a fancy dress show" width="598" height="900" loading="lazy" decoding="async"><img src="images/29-a-little-boy-in-a-red.jpg" alt="A little boy in a red apple costume holding a microphone at a fancy dress show" width="675" height="900" loading="lazy" decoding="async"><img src="images/30-a-child-dressed-in-white-with.jpg" alt="A child dressed in white with round glasses and a walking stick at a fancy dress show" width="416" height="900" loading="lazy" decoding="async"></div><div class="gallery" id="more-fancy" hidden><img src="images/31-a-little-boy-dressed-as-a.jpg" alt="A little boy dressed as a carrot speaking into a microphone at a fancy dress show" width="508" height="900" loading="lazy" decoding="async"><img src="images/32-children-in-fruit-and-vegetable-costumes.jpg" alt="Children in fruit and vegetable costumes performing on stage at a fancy dress show" width="716" height="402" loading="lazy" decoding="async"></div><button class="btn alt" type="button" data-more="more-fancy">See more photos (2)</button></div>
+<div class="card"><h3>Picnic</h3><div class="gallery"><img src="images/33-students-and-teachers-posing-for-a.jpg" alt="Students and teachers posing for a group photo in front of a giant statue on a school picnic" width="900" height="675" loading="lazy" decoding="async"><img src="images/34-young-children-in-pink-uniforms-sitting.jpg" alt="Young children in pink uniforms sitting on old stone steps at a fort and making victory signs" width="675" height="900" loading="lazy" decoding="async"><img src="images/35-young-children-in-pink-uniforms-standing.jpg" alt="Young children in pink uniforms standing on a stone wall holding hands during a fort visit" width="900" height="675" loading="lazy" decoding="async"><img src="images/36-young-children-and-teachers-sitting-on.jpg" alt="Young children and teachers sitting on the old stone steps of a fort during a picnic" width="675" height="900" loading="lazy" decoding="async"></div></div>
+<div class="card"><h3>Annual Day</h3><div class="gallery"><img src="images/37-young-girls-in-white-dresses-performing.jpg" alt="Young girls in white dresses performing a group dance on stage at Annual Day" width="900" height="517" loading="lazy" decoding="async"><img src="images/38-young-boys-in-kurtas-and-colourful.jpg" alt="Young boys in kurtas and colourful turbans performing a dance on stage at Annual Day" width="900" height="517" loading="lazy" decoding="async"></div></div>
+<div class="card"><h3>Sports Day</h3><div class="gallery"><img src="images/39-boys-in-blue-sports-shirts-standing.jpg" alt="Boys in blue sports shirts standing together in a line on the school ground" width="900" height="600" loading="lazy" decoding="async"><img src="images/40-girls-in-house-colour-sports-shirts.jpg" alt="Girls in house-colour sports shirts posing with victory signs on the ground" width="900" height="600" loading="lazy" decoding="async"><img src="images/41-girls-in-red-sports-shirts-posing.jpg" alt="Girls in red sports shirts posing together outdoors" width="900" height="600" loading="lazy" decoding="async"></div><div class="gallery" id="more-sports" hidden><img src="images/42-girls-in-yellow-sports-shirts-posing.jpg" alt="Girls in yellow sports shirts posing together on the school ground" width="900" height="600" loading="lazy" decoding="async"><img src="images/43-young-students-sitting-cross-legged-during.jpg" alt="Young students sitting cross-legged during a yoga and meditation session" width="900" height="675" loading="lazy" decoding="async"></div><button class="btn alt" type="button" data-more="more-sports">See more photos (2)</button></div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Little Flower English Medium School, Panchali, Palghar. Run by Vidyanand Shikshan Sanstha. All rights reserved.<br><a href="https://www.instagram.com/littleflower.panchali/" target="_blank" rel="noopener">Follow us on Instagram: @littleflower.panchali</a></div></footer>
+<script>(function(){try{var S={1:1,2:1,3:1,4:1,5:1,6:1},OPEN=420,CLOSE=795,DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],WD={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+function now(){var o={};new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Kolkata',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){o[x.type]=x.value});return{d:WD[o.weekday],m:(+o.hour%24)*60+(+o.minute)}}
+function f(m){var h=Math.floor(m/60),mm=m%60;return (h%12||12)+':'+(mm<10?'0':'')+mm+' '+(h>=12?'PM':'AM')}
+function st(){var n=now(),isOpen=S[n.d]&&n.m>=OPEN&&n.m<CLOSE,label,detail='';
+if(isOpen){label='Open now';detail=' · Closes '+f(CLOSE)}else{label='Closed';for(var i=0;i<8;i++){var d=(n.d+i)%7;if(S[d]&&(i>0||n.m<OPEN)){detail=' · Opens '+(i===0?'today':i===1?'tomorrow':DN[d])+' '+f(OPEN);break}}}
+document.querySelectorAll('[data-s-label]').forEach(function(e){e.textContent=label});
+document.querySelectorAll('[data-s-detail]').forEach(function(e){e.textContent=detail});
+document.querySelectorAll('[data-status],[data-s-inline]').forEach(function(e){e.classList.toggle('open',!!isOpen)});
+document.querySelectorAll('[data-s-inline]').forEach(function(e){e.textContent=label+detail})}
+st();setInterval(st,30000)}catch(e){}})();</script>
+<script>(function(){var m=document.getElementById('top'),a=document.getElementById('activities-page');function r(){var h=location.hash.slice(1),on=h==='activities';m.hidden=on;a.hidden=!on;if(on){window.scrollTo(0,0)}else if(h){var e=document.getElementById(h);if(e){e.scrollIntoView()}}else{window.scrollTo(0,0)}}window.addEventListener('hashchange',r);r()})();</script>
+<script>(function(){document.querySelectorAll('[data-more]').forEach(function(b){var t=document.getElementById(b.getAttribute('data-more')),n=t.children.length;b.addEventListener('click',function(){var o=t.hidden;t.hidden=!o;b.textContent=o?'Show fewer photos':'See more photos ('+n+')'})})})();</script>
+</body>
+</html>
